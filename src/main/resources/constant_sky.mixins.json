@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.bbluejing.constant_sky.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "LevelRendererMixin",
+    "SkyRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

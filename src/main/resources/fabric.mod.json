@@ -1,0 +1,28 @@
+{
+	"schemaVersion": 1,
+	"id": "constant_sky",
+	"version": "${version}",
+	"name": "Constant Sky",
+	"description": "Makes the sky a single constant color at all times, in all biomes and dimensions.",
+	"authors": [
+		"bbluejing"
+	],
+	"license": "MIT",
+	"environment": "client",
+
+	"entrypoints": {
+		"client": [
+			"com.bbluejing.constant_sky.ConstantSky"
+		]
+	},
+
+	"mixins": [
+		"constant_sky.mixins.json"
+	],
+
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": ">=26.1.2",
+		"java": ">=25"
+	}
+}
